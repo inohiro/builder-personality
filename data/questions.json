@@ -1,0 +1,863 @@
+[
+  {
+    "id": "q01-lambda-ecs",
+    "category": "Compute",
+    "prompt": "How would you rather run your next app?",
+    "options": [
+      {
+        "id": "lambda",
+        "name": "AWS Lambda",
+        "description": "Run code without managing servers.",
+        "icon": "/icons/lambda.svg",
+        "trait": "serverless"
+      },
+      {
+        "id": "ecs",
+        "name": "Amazon ECS",
+        "description": "Orchestrate your containers on AWS.",
+        "icon": "/icons/ecs.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q02-ecs-eks",
+    "category": "Containers",
+    "prompt": "Which container world would you explore?",
+    "options": [
+      {
+        "id": "ecs",
+        "name": "Amazon ECS",
+        "description": "Orchestrate your containers on AWS.",
+        "icon": "/icons/ecs.svg",
+        "trait": "architect"
+      },
+      {
+        "id": "eks",
+        "name": "Amazon EKS",
+        "description": "Run Kubernetes on AWS.",
+        "icon": "/icons/eks.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q03-lambda-ec2",
+    "category": "Compute",
+    "prompt": "What would you reach for to run code?",
+    "options": [
+      {
+        "id": "lambda",
+        "name": "AWS Lambda",
+        "description": "Run code without managing servers.",
+        "icon": "/icons/lambda.svg",
+        "trait": "serverless"
+      },
+      {
+        "id": "ec2",
+        "name": "Amazon EC2",
+        "description": "Build on virtual servers you control.",
+        "icon": "/icons/ec2.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q04-lightsail-lambda",
+    "category": "Compute",
+    "prompt": "What sounds more fun for a small app?",
+    "options": [
+      {
+        "id": "lightsail",
+        "name": "Amazon Lightsail",
+        "description": "Launch a simple cloud application.",
+        "icon": "/icons/lightsail.svg",
+        "trait": "explorer"
+      },
+      {
+        "id": "lambda",
+        "name": "AWS Lambda",
+        "description": "Run code without managing servers.",
+        "icon": "/icons/lambda.svg",
+        "trait": "serverless"
+      }
+    ]
+  },
+  {
+    "id": "q05-fargate-ec2",
+    "category": "Containers",
+    "prompt": "How would you rather run containers?",
+    "options": [
+      {
+        "id": "fargate",
+        "name": "AWS Fargate",
+        "description": "Run containers without managing servers.",
+        "icon": "/icons/fargate.svg",
+        "trait": "serverless"
+      },
+      {
+        "id": "ec2",
+        "name": "Amazon EC2",
+        "description": "Build on virtual servers you control.",
+        "icon": "/icons/ec2.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q06-ec2-ecs",
+    "category": "Compute",
+    "prompt": "Which building block sparks more ideas?",
+    "options": [
+      {
+        "id": "ec2",
+        "name": "Amazon EC2",
+        "description": "Build on virtual servers you control.",
+        "icon": "/icons/ec2.svg",
+        "trait": "architect"
+      },
+      {
+        "id": "ecs",
+        "name": "Amazon ECS",
+        "description": "Orchestrate your containers on AWS.",
+        "icon": "/icons/ecs.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q07-dynamodb-aurora",
+    "category": "Database",
+    "prompt": "Which database would you choose to explore?",
+    "options": [
+      {
+        "id": "dynamodb",
+        "name": "Amazon DynamoDB",
+        "description": "Build with a serverless NoSQL database.",
+        "icon": "/icons/dynamodb.svg",
+        "trait": "serverless"
+      },
+      {
+        "id": "aurora",
+        "name": "Amazon Aurora",
+        "description": "Power applications with a relational database.",
+        "icon": "/icons/aurora.svg",
+        "trait": "data"
+      }
+    ]
+  },
+  {
+    "id": "q08-aurora-rds",
+    "category": "Database",
+    "prompt": "Which relational database would you try?",
+    "options": [
+      {
+        "id": "aurora",
+        "name": "Amazon Aurora",
+        "description": "Power applications with a relational database.",
+        "icon": "/icons/aurora.svg",
+        "trait": "data"
+      },
+      {
+        "id": "rds",
+        "name": "Amazon RDS",
+        "description": "Choose a managed relational database engine.",
+        "icon": "/icons/rds.svg",
+        "trait": "data"
+      }
+    ]
+  },
+  {
+    "id": "q09-documentdb-neptune",
+    "category": "Database",
+    "prompt": "Which data model sounds more interesting?",
+    "options": [
+      {
+        "id": "documentdb",
+        "name": "Amazon DocumentDB",
+        "description": "Work with flexible JSON documents.",
+        "icon": "/icons/documentdb.svg",
+        "trait": "data"
+      },
+      {
+        "id": "neptune",
+        "name": "Amazon Neptune",
+        "description": "Explore relationships with a graph database.",
+        "icon": "/icons/neptune.svg",
+        "trait": "data"
+      }
+    ]
+  },
+  {
+    "id": "q10-dynamodb-elasticache",
+    "category": "Database",
+    "prompt": "What would you rather optimize?",
+    "options": [
+      {
+        "id": "dynamodb",
+        "name": "Amazon DynamoDB",
+        "description": "Build with a serverless NoSQL database.",
+        "icon": "/icons/dynamodb.svg",
+        "trait": "serverless"
+      },
+      {
+        "id": "elasticache",
+        "name": "Amazon ElastiCache",
+        "description": "Speed up applications with an in-memory cache.",
+        "icon": "/icons/elasticache.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q11-documentdb-rds",
+    "category": "Database",
+    "prompt": "Which kind of database would you pick for a prototype?",
+    "options": [
+      {
+        "id": "documentdb",
+        "name": "Amazon DocumentDB",
+        "description": "Work with flexible JSON documents.",
+        "icon": "/icons/documentdb.svg",
+        "trait": "data"
+      },
+      {
+        "id": "rds",
+        "name": "Amazon RDS",
+        "description": "Choose a managed relational database engine.",
+        "icon": "/icons/rds.svg",
+        "trait": "data"
+      }
+    ]
+  },
+  {
+    "id": "q12-neptune-dynamodb",
+    "category": "Database",
+    "prompt": "Where does your curiosity lead?",
+    "options": [
+      {
+        "id": "neptune",
+        "name": "Amazon Neptune",
+        "description": "Explore relationships with a graph database.",
+        "icon": "/icons/neptune.svg",
+        "trait": "data"
+      },
+      {
+        "id": "dynamodb",
+        "name": "Amazon DynamoDB",
+        "description": "Build with a serverless NoSQL database.",
+        "icon": "/icons/dynamodb.svg",
+        "trait": "serverless"
+      }
+    ]
+  },
+  {
+    "id": "q13-s3-efs",
+    "category": "Storage",
+    "prompt": "How would you rather store shared data?",
+    "options": [
+      {
+        "id": "s3",
+        "name": "Amazon S3",
+        "description": "Store and retrieve objects at scale.",
+        "icon": "/icons/s3.svg",
+        "trait": "serverless"
+      },
+      {
+        "id": "efs",
+        "name": "Amazon EFS",
+        "description": "Share elastic file storage across workloads.",
+        "icon": "/icons/efs.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q14-efs-fsx",
+    "category": "Storage",
+    "prompt": "Which storage service would you try?",
+    "options": [
+      {
+        "id": "efs",
+        "name": "Amazon EFS",
+        "description": "Share elastic file storage across workloads.",
+        "icon": "/icons/efs.svg",
+        "trait": "architect"
+      },
+      {
+        "id": "fsx",
+        "name": "Amazon FSx",
+        "description": "Use managed file systems for your workloads.",
+        "icon": "/icons/fsx.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q15-s3-fsx",
+    "category": "Storage",
+    "prompt": "Which building block catches your eye?",
+    "options": [
+      {
+        "id": "s3",
+        "name": "Amazon S3",
+        "description": "Store and retrieve objects at scale.",
+        "icon": "/icons/s3.svg",
+        "trait": "serverless"
+      },
+      {
+        "id": "fsx",
+        "name": "Amazon FSx",
+        "description": "Use managed file systems for your workloads.",
+        "icon": "/icons/fsx.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q16-sqs-eventbridge",
+    "category": "Integration",
+    "prompt": "Which way of connecting components feels more natural?",
+    "options": [
+      {
+        "id": "sqs",
+        "name": "Amazon SQS",
+        "description": "Queue messages between components.",
+        "icon": "/icons/sqs.svg",
+        "trait": "architect"
+      },
+      {
+        "id": "eventbridge",
+        "name": "Amazon EventBridge",
+        "description": "Connect applications with events.",
+        "icon": "/icons/eventbridge.svg",
+        "trait": "serverless"
+      }
+    ]
+  },
+  {
+    "id": "q17-sqs-sns",
+    "category": "Integration",
+    "prompt": "What would you rather use to move a message?",
+    "options": [
+      {
+        "id": "sqs",
+        "name": "Amazon SQS",
+        "description": "Queue messages between components.",
+        "icon": "/icons/sqs.svg",
+        "trait": "architect"
+      },
+      {
+        "id": "sns",
+        "name": "Amazon SNS",
+        "description": "Publish notifications to many subscribers.",
+        "icon": "/icons/sns.svg",
+        "trait": "explorer"
+      }
+    ]
+  },
+  {
+    "id": "q18-eventbridge-step-functions",
+    "category": "Integration",
+    "prompt": "Which event-driven building block would you pick?",
+    "options": [
+      {
+        "id": "eventbridge",
+        "name": "Amazon EventBridge",
+        "description": "Connect applications with events.",
+        "icon": "/icons/eventbridge.svg",
+        "trait": "serverless"
+      },
+      {
+        "id": "step-functions",
+        "name": "AWS Step Functions",
+        "description": "Coordinate workflows visually.",
+        "icon": "/icons/step-functions.svg",
+        "trait": "serverless"
+      }
+    ]
+  },
+  {
+    "id": "q19-kinesis-sqs",
+    "category": "Integration",
+    "prompt": "What kind of flow would you explore?",
+    "options": [
+      {
+        "id": "kinesis",
+        "name": "Amazon Kinesis Data Streams",
+        "description": "Capture and process streaming data.",
+        "icon": "/icons/kinesis.svg",
+        "trait": "data"
+      },
+      {
+        "id": "sqs",
+        "name": "Amazon SQS",
+        "description": "Queue messages between components.",
+        "icon": "/icons/sqs.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q20-sns-eventbridge",
+    "category": "Integration",
+    "prompt": "Which messaging pattern sounds more exciting?",
+    "options": [
+      {
+        "id": "sns",
+        "name": "Amazon SNS",
+        "description": "Publish notifications to many subscribers.",
+        "icon": "/icons/sns.svg",
+        "trait": "explorer"
+      },
+      {
+        "id": "eventbridge",
+        "name": "Amazon EventBridge",
+        "description": "Connect applications with events.",
+        "icon": "/icons/eventbridge.svg",
+        "trait": "serverless"
+      }
+    ]
+  },
+  {
+    "id": "q21-step-functions-kinesis",
+    "category": "Integration",
+    "prompt": "Which flow would you build first?",
+    "options": [
+      {
+        "id": "step-functions",
+        "name": "AWS Step Functions",
+        "description": "Coordinate workflows visually.",
+        "icon": "/icons/step-functions.svg",
+        "trait": "serverless"
+      },
+      {
+        "id": "kinesis",
+        "name": "Amazon Kinesis Data Streams",
+        "description": "Capture and process streaming data.",
+        "icon": "/icons/kinesis.svg",
+        "trait": "data"
+      }
+    ]
+  },
+  {
+    "id": "q22-bedrock-sagemaker-ai",
+    "category": "AI and ML",
+    "prompt": "Which AI journey sounds more like you?",
+    "options": [
+      {
+        "id": "bedrock",
+        "name": "Amazon Bedrock",
+        "description": "Build with foundation models through an API.",
+        "icon": "/icons/bedrock.svg",
+        "trait": "explorer"
+      },
+      {
+        "id": "sagemaker-ai",
+        "name": "Amazon SageMaker AI",
+        "description": "Build, train, and deploy machine learning models.",
+        "icon": "/icons/sagemaker-ai.svg",
+        "trait": "data"
+      }
+    ]
+  },
+  {
+    "id": "q23-bedrock-bedrock-agentcore",
+    "category": "AI and ML",
+    "prompt": "Which AI building block would you try first?",
+    "options": [
+      {
+        "id": "bedrock",
+        "name": "Amazon Bedrock",
+        "description": "Build with foundation models through an API.",
+        "icon": "/icons/bedrock.svg",
+        "trait": "explorer"
+      },
+      {
+        "id": "bedrock-agentcore",
+        "name": "Amazon Bedrock AgentCore",
+        "description": "Build and operate AI agents.",
+        "icon": "/icons/bedrock-agentcore.svg",
+        "trait": "explorer"
+      }
+    ]
+  },
+  {
+    "id": "q24-amazon-q-bedrock",
+    "category": "AI and ML",
+    "prompt": "What sparks your curiosity today?",
+    "options": [
+      {
+        "id": "amazon-q",
+        "name": "Amazon Q",
+        "description": "Explore AI-powered assistance.",
+        "icon": "/icons/amazon-q.svg",
+        "trait": "explorer"
+      },
+      {
+        "id": "bedrock",
+        "name": "Amazon Bedrock",
+        "description": "Build with foundation models through an API.",
+        "icon": "/icons/bedrock.svg",
+        "trait": "explorer"
+      }
+    ]
+  },
+  {
+    "id": "q25-bedrock-agentcore-sagemaker-ai",
+    "category": "AI and ML",
+    "prompt": "Which AI adventure would you embark on?",
+    "options": [
+      {
+        "id": "bedrock-agentcore",
+        "name": "Amazon Bedrock AgentCore",
+        "description": "Build and operate AI agents.",
+        "icon": "/icons/bedrock-agentcore.svg",
+        "trait": "explorer"
+      },
+      {
+        "id": "sagemaker-ai",
+        "name": "Amazon SageMaker AI",
+        "description": "Build, train, and deploy machine learning models.",
+        "icon": "/icons/sagemaker-ai.svg",
+        "trait": "data"
+      }
+    ]
+  },
+  {
+    "id": "q26-athena-redshift",
+    "category": "Analytics",
+    "prompt": "How would you rather explore your data?",
+    "options": [
+      {
+        "id": "athena",
+        "name": "Amazon Athena",
+        "description": "Query data in place using SQL.",
+        "icon": "/icons/athena.svg",
+        "trait": "data"
+      },
+      {
+        "id": "redshift",
+        "name": "Amazon Redshift",
+        "description": "Analyze data with a cloud data warehouse.",
+        "icon": "/icons/redshift.svg",
+        "trait": "data"
+      }
+    ]
+  },
+  {
+    "id": "q27-glue-athena",
+    "category": "Analytics",
+    "prompt": "Which data task would you tackle first?",
+    "options": [
+      {
+        "id": "glue",
+        "name": "AWS Glue",
+        "description": "Prepare and integrate data for analytics.",
+        "icon": "/icons/glue.svg",
+        "trait": "data"
+      },
+      {
+        "id": "athena",
+        "name": "Amazon Athena",
+        "description": "Query data in place using SQL.",
+        "icon": "/icons/athena.svg",
+        "trait": "data"
+      }
+    ]
+  },
+  {
+    "id": "q28-opensearch-redshift",
+    "category": "Analytics",
+    "prompt": "What would you rather explore?",
+    "options": [
+      {
+        "id": "opensearch",
+        "name": "Amazon OpenSearch Service",
+        "description": "Search and analyze data interactively.",
+        "icon": "/icons/opensearch.svg",
+        "trait": "data"
+      },
+      {
+        "id": "redshift",
+        "name": "Amazon Redshift",
+        "description": "Analyze data with a cloud data warehouse.",
+        "icon": "/icons/redshift.svg",
+        "trait": "data"
+      }
+    ]
+  },
+  {
+    "id": "q29-kinesis-glue",
+    "category": "Analytics",
+    "prompt": "Which data building block interests you?",
+    "options": [
+      {
+        "id": "kinesis",
+        "name": "Amazon Kinesis Data Streams",
+        "description": "Capture and process streaming data.",
+        "icon": "/icons/kinesis.svg",
+        "trait": "data"
+      },
+      {
+        "id": "glue",
+        "name": "AWS Glue",
+        "description": "Prepare and integrate data for analytics.",
+        "icon": "/icons/glue.svg",
+        "trait": "data"
+      }
+    ]
+  },
+  {
+    "id": "q30-cloudwatch-x-ray",
+    "category": "Observability",
+    "prompt": "What would you look at first?",
+    "options": [
+      {
+        "id": "cloudwatch",
+        "name": "Amazon CloudWatch",
+        "description": "Monitor metrics, logs, and alarms.",
+        "icon": "/icons/cloudwatch.svg",
+        "trait": "architect"
+      },
+      {
+        "id": "x-ray",
+        "name": "AWS X-Ray",
+        "description": "Trace requests through distributed systems.",
+        "icon": "/icons/x-ray.svg",
+        "trait": "explorer"
+      }
+    ]
+  },
+  {
+    "id": "q31-cloudtrail-cloudwatch",
+    "category": "Observability",
+    "prompt": "Which kind of visibility calls to you?",
+    "options": [
+      {
+        "id": "cloudtrail",
+        "name": "AWS CloudTrail",
+        "description": "Track activity across your AWS account.",
+        "icon": "/icons/cloudtrail.svg",
+        "trait": "architect"
+      },
+      {
+        "id": "cloudwatch",
+        "name": "Amazon CloudWatch",
+        "description": "Monitor metrics, logs, and alarms.",
+        "icon": "/icons/cloudwatch.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q32-x-ray-cloudtrail",
+    "category": "Observability",
+    "prompt": "Which detective tool would you choose?",
+    "options": [
+      {
+        "id": "x-ray",
+        "name": "AWS X-Ray",
+        "description": "Trace requests through distributed systems.",
+        "icon": "/icons/x-ray.svg",
+        "trait": "explorer"
+      },
+      {
+        "id": "cloudtrail",
+        "name": "AWS CloudTrail",
+        "description": "Track activity across your AWS account.",
+        "icon": "/icons/cloudtrail.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q33-cdk-cloudformation",
+    "category": "Developer Tools",
+    "prompt": "How would you define infrastructure?",
+    "options": [
+      {
+        "id": "cdk",
+        "name": "AWS Cloud Development Kit",
+        "description": "Define infrastructure with programming languages.",
+        "icon": "/icons/cdk.svg",
+        "trait": "explorer"
+      },
+      {
+        "id": "cloudformation",
+        "name": "AWS CloudFormation",
+        "description": "Define cloud infrastructure using templates.",
+        "icon": "/icons/cloudformation.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q34-codebuild-codepipeline",
+    "category": "Developer Tools",
+    "prompt": "Which part of delivery would you automate first?",
+    "options": [
+      {
+        "id": "codebuild",
+        "name": "AWS CodeBuild",
+        "description": "Build and test code in the cloud.",
+        "icon": "/icons/codebuild.svg",
+        "trait": "architect"
+      },
+      {
+        "id": "codepipeline",
+        "name": "AWS CodePipeline",
+        "description": "Automate release workflows.",
+        "icon": "/icons/codepipeline.svg",
+        "trait": "serverless"
+      }
+    ]
+  },
+  {
+    "id": "q35-amplify-cdk",
+    "category": "Developer Tools",
+    "prompt": "Which builder experience would you try?",
+    "options": [
+      {
+        "id": "amplify",
+        "name": "AWS Amplify",
+        "description": "Build and ship full-stack web apps.",
+        "icon": "/icons/amplify.svg",
+        "trait": "explorer"
+      },
+      {
+        "id": "cdk",
+        "name": "AWS Cloud Development Kit",
+        "description": "Define infrastructure with programming languages.",
+        "icon": "/icons/cdk.svg",
+        "trait": "explorer"
+      }
+    ]
+  },
+  {
+    "id": "q36-api-gateway-appsync",
+    "category": "Networking and APIs",
+    "prompt": "Which API experience would you build?",
+    "options": [
+      {
+        "id": "api-gateway",
+        "name": "Amazon API Gateway",
+        "description": "Create and manage APIs.",
+        "icon": "/icons/api-gateway.svg",
+        "trait": "serverless"
+      },
+      {
+        "id": "appsync",
+        "name": "AWS AppSync",
+        "description": "Build data-driven APIs and real-time experiences.",
+        "icon": "/icons/appsync.svg",
+        "trait": "explorer"
+      }
+    ]
+  },
+  {
+    "id": "q37-cloudfront-route-53",
+    "category": "Networking and APIs",
+    "prompt": "Which part of the web would you work on?",
+    "options": [
+      {
+        "id": "cloudfront",
+        "name": "Amazon CloudFront",
+        "description": "Deliver content closer to users.",
+        "icon": "/icons/cloudfront.svg",
+        "trait": "serverless"
+      },
+      {
+        "id": "route-53",
+        "name": "Amazon Route 53",
+        "description": "Route users to applications with DNS.",
+        "icon": "/icons/route-53.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q38-amplify-api-gateway",
+    "category": "Networking and APIs",
+    "prompt": "Which app-building tool catches your eye?",
+    "options": [
+      {
+        "id": "amplify",
+        "name": "AWS Amplify",
+        "description": "Build and ship full-stack web apps.",
+        "icon": "/icons/amplify.svg",
+        "trait": "explorer"
+      },
+      {
+        "id": "api-gateway",
+        "name": "Amazon API Gateway",
+        "description": "Create and manage APIs.",
+        "icon": "/icons/api-gateway.svg",
+        "trait": "serverless"
+      }
+    ]
+  },
+  {
+    "id": "q39-guardduty-security-hub",
+    "category": "Security",
+    "prompt": "What would you investigate first?",
+    "options": [
+      {
+        "id": "guardduty",
+        "name": "Amazon GuardDuty",
+        "description": "Detect potential security threats.",
+        "icon": "/icons/guardduty.svg",
+        "trait": "architect"
+      },
+      {
+        "id": "security-hub",
+        "name": "AWS Security Hub",
+        "description": "View security findings in one place.",
+        "icon": "/icons/security-hub.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q40-cognito-iam-identity-center",
+    "category": "Security",
+    "prompt": "Which identity challenge would you take on?",
+    "options": [
+      {
+        "id": "cognito",
+        "name": "Amazon Cognito",
+        "description": "Add sign-in and identity to your apps.",
+        "icon": "/icons/cognito.svg",
+        "trait": "serverless"
+      },
+      {
+        "id": "iam-identity-center",
+        "name": "AWS IAM Identity Center",
+        "description": "Manage workforce access to AWS accounts.",
+        "icon": "/icons/iam-identity-center.svg",
+        "trait": "architect"
+      }
+    ]
+  },
+  {
+    "id": "q41-cloudtrail-guardduty",
+    "category": "Security",
+    "prompt": "Which security perspective interests you?",
+    "options": [
+      {
+        "id": "cloudtrail",
+        "name": "AWS CloudTrail",
+        "description": "Track activity across your AWS account.",
+        "icon": "/icons/cloudtrail.svg",
+        "trait": "architect"
+      },
+      {
+        "id": "guardduty",
+        "name": "Amazon GuardDuty",
+        "description": "Detect potential security threats.",
+        "icon": "/icons/guardduty.svg",
+        "trait": "architect"
+      }
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+.envrc
+.envrc~
+.mfa.env
+.env
+.env.*
+node_modules/
+tmp/
